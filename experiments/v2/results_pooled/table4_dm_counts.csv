@@ -1,0 +1,7 @@
+Bits,Comparison,Units_significantly_better,Units_significantly_worse,Units_total
+4,FWHT vs Direct,0,8,20
+4,RFWHT vs Direct,0,9,20
+3,FWHT vs Direct,2,0,20
+3,RFWHT vs Direct,2,1,20
+2,FWHT vs Direct,8,3,20
+2,RFWHT vs Direct,8,1,20

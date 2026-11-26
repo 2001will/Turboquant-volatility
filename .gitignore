@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+
+# Data and models are recreated by the scripts
+data/
+models/
+edge_models/
+research_archive/
+experiments/v2/outputs*/
+*.pth
+*.pt
+*.tqv2
+*.zip
+*.gz
